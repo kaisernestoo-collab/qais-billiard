@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { background: #08080a; color: #e9e9ee; min-height: 100%; }
+body { font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-tap-highlight-color: transparent; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold tracking-wide transition active:scale-[.98] disabled:opacity-40 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-400; }
+.btn-gold { @apply btn bg-gradient-to-b from-gold-300 to-gold-500 text-ink-950 hover:from-gold-300 hover:to-gold-400; }
+.btn-dark { @apply btn border border-ink-500 bg-ink-800 text-ash-200 hover:bg-ink-700; }
+.field { @apply w-full rounded-lg border border-ink-500 bg-ink-900 px-4 py-3 text-base text-white placeholder:text-ash-400/60 focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400; }
+.panel { @apply rounded-2xl border border-ink-600 bg-ink-800/80; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
